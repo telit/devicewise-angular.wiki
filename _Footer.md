@@ -1,1 +1,1 @@
-© Telit 2018 All rights reserved.
+© Telit 2019 All rights reserved.
